@@ -1,0 +1,101 @@
+# API Contracts: Docusaurus UI Upgrade
+
+## Theme Management API
+
+### GET /api/theme/current
+**Description**: Retrieve the currently active theme settings
+
+**Request**:
+- Method: GET
+- URL: /api/theme/current
+- Headers: None required
+
+**Response**:
+- Status: 200 OK
+- Content-Type: application/json
+- Body:
+```json
+{
+  "id": "string",
+  "name": "string",
+  "primaryColors": ["string"],
+  "backgroundColor": "string",
+  "textColor": "string",
+  "linkColor": "string",
+  "linkHoverColor": "string",
+  "codeFontSize": "string",
+  "highlightedCodeBackground": "string",
+  "navbarStyling": {
+    "brandBackground": "string",
+    "brandPadding": "string",
+    "brandBorderRadius": "string",
+    "navbarBackground": "string"
+  },
+  "footerStyling": {
+    "background": "string",
+    "textColor": "string",
+    "linkColor": "string",
+    "linkHoverColor": "string",
+    "copyrightColor": "string"
+  },
+  "heroSectionGradient": "string"
+}
+```
+
+### POST /api/theme/switch
+**Description**: Switch between light and dark themes
+
+**Request**:
+- Method: POST
+- URL: /api/theme/switch
+- Headers: 
+  - Content-Type: application/json
+- Body:
+```json
+{
+  "themeName": "string"
+}
+```
+
+**Response**:
+- Status: 200 OK
+- Content-Type: application/json
+- Body:
+```json
+{
+  "success": "boolean",
+  "message": "string",
+  "appliedTheme": {
+    "id": "string",
+    "name": "string"
+  }
+}
+```
+
+**Error Responses**:
+- 400 Bad Request: If themeName is invalid
+- 500 Internal Server Error: If theme switching fails
+
+### GET /api/theme/available
+**Description**: Retrieve all available themes
+
+**Request**:
+- Method: GET
+- URL: /api/theme/available
+- Headers: None required
+
+**Response**:
+- Status: 200 OK
+- Content-Type: application/json
+- Body:
+```json
+{
+  "themes": [
+    {
+      "id": "string",
+      "name": "string",
+      "displayName": "string"
+    }
+  ]
+}
+```

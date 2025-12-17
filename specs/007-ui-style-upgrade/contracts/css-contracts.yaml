@@ -1,0 +1,68 @@
+# CSS Contracts: UI Style Upgrade
+
+## Interactive Elements Styling Contract
+
+### Hover State Styling
+**Selector**: `[data-section="navbar"] a:hover, [data-section="footer"] a:hover, [data-section="textbook"] a:hover, [data-section="ot-blog"] a:hover`
+
+**Properties**:
+- color: #2563eb (FR-001)
+- transition: color 0.2s ease (for smooth color change)
+
+### Focus State Styling
+**Selector**: `[data-section="navbar"] a:focus, [data-section="footer"] a:focus, [data-section="textbook"] a:focus, [data-section="ot-blog"] a:focus`
+
+**Properties**:
+- color: #2563eb (FR-001)
+- outline: 2px solid #2563eb (for accessibility)
+- outline-offset: 2px
+
+### Textbook Heading Styling
+**Selector**: `[data-section="textbook"] h1, [data-section="textbook"] h2, [data-section="textbook"] h3, [data-section="textbook"] h4, [data-section="textbook"] h5, [data-section="textbook"] h6`
+
+**Properties**:
+- color: #000000 (FR-002)
+- font-weight: 600 (to maintain visibility)
+
+## Alternative Approach for Docusaurus Compatibility
+
+Since Docusaurus may use specific class names, the following selectors might be more appropriate:
+
+### Navbar Interactive Elements
+**Selector**: `.navbar__link:hover, .navbar__link:focus, .navbar__item a:hover, .navbar__item a:focus`
+
+**Properties**:
+- color: #2563eb !important (FR-001)
+
+### Footer Interactive Elements
+**Selector**: `.footer__link:hover, .footer__link:focus, .footer__item a:hover, .footer__item a:focus`
+
+**Properties**:
+- color: #2563eb !important (FR-001)
+
+### Textbook Section Elements
+**Selector**: `.markdown h1, .markdown h2, .markdown h3, .markdown h4, .markdown h5, .markdown h6`
+
+**Properties**:
+- color: #000000 !important (FR-002)
+
+## Validation Requirements
+
+**Accessibility Contract**:
+- All color contrast ratios must be >= 4.5:1 (WCAG AA compliance)
+- Interactive elements must have visible focus indicators
+- Hover states should transition smoothly for better UX
+
+**Scope Contract**:
+- Changes should only affect navbar, footer, textbook, and OT blog sections
+- Other site sections should remain unchanged
+- Existing functionality should not be broken
+
+## Responsive Considerations
+
+All styling must work across:
+- Desktop: 1200px and above
+- Tablet: 768px to 1199px
+- Mobile: below 768px
+
+For touch devices, focus states will be particularly important since hover states are less relevant.

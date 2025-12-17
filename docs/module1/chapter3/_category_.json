@@ -1,0 +1,8 @@
+{
+  "label": "Chapter 3: Implementing Python-Based Robot Control",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Using Python and rclpy to bridge AI logic with robot controllers."
+  }
+}

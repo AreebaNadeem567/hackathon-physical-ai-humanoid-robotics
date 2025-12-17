@@ -1,0 +1,9 @@
+{
+  "label": "Module 4 - Vision-Language-Action (VLA)",
+  "position": 4,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Multimodal AI systems integrating vision, language, and action for humanoid robots."
+  }
+}

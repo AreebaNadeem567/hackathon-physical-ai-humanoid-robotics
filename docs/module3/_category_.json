@@ -1,0 +1,9 @@
+{
+  "label": "Module 3 - The AI-Robot Brain (NVIDIA Isaac™)",
+  "position": 3,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "AI-based perception, navigation, and decision-making systems using NVIDIA Isaac platform for humanoid robots."
+  }
+}

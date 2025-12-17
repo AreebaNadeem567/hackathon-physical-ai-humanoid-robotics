@@ -1,0 +1,9 @@
+{
+  "label": "Module 2 - The Digital Twin (Gazebo & Unity)",
+  "position": 2,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Simulation-first robotics using digital twins with focus on Gazebo simulation for humanoid robots."
+  }
+}
